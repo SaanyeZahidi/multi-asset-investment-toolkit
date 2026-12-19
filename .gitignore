@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+~$*.xlsx
+.ipynb_checkpoints/
+.vscode/

@@ -1,0 +1,10 @@
+[project]
+name = "finkit"
+version = "1.0.0"
+description = "Derivatives, real estate, fixed income and equity valuation analytics"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "matplotlib", "numpy-financial", "openpyxl", "yfinance"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

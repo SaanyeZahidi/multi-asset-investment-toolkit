@@ -1,0 +1,224 @@
+{
+  "as_of": "2026-12-18",
+  "spot": 1037.25,
+  "risk_free": 0.0498,
+  "div_yield": 0.005668835864063629,
+  "realised_vol_1y": 0.2028806593777544,
+  "atm_30d_call": {
+    "price": 24.553,
+    "delta": 0.5181,
+    "gamma": 0.0066,
+    "theta": -0.4622,
+    "vega": 1.1845
+  },
+  "atm_30d_put": {
+    "price": 23.538,
+    "delta": -0.4815,
+    "gamma": 0.0066,
+    "theta": -0.3369,
+    "vega": 1.1845
+  },
+  "strategies": {
+    "Covered Call": {
+      "legs": "long stock, short call K=$1,089",
+      "net_premium": 7.75,
+      "max_profit": 59.5,
+      "max_loss": -1029.5,
+      "breakevens": [
+        1029.5
+      ],
+      "delta": 0.772,
+      "gamma": -0.00501,
+      "theta": 0.331,
+      "vega": -0.898
+    },
+    "Cash-Secured Put": {
+      "legs": "short put K=$985",
+      "net_premium": 5.36,
+      "max_profit": 5.36,
+      "max_loss": -979.64,
+      "breakevens": [
+        979.64
+      ],
+      "delta": 0.163,
+      "gamma": -0.00409,
+      "theta": 0.227,
+      "vega": -0.734
+    },
+    "Protective Put": {
+      "legs": "long stock, long put K=$985",
+      "net_premium": -5.36,
+      "max_profit": null,
+      "max_loss": -57.61,
+      "breakevens": [
+        1042.61
+      ],
+      "delta": 0.837,
+      "gamma": 0.00409,
+      "theta": -0.227,
+      "vega": 0.734
+    },
+    "Collar": {
+      "legs": "long stock, long put K=$985, short call K=$1,089",
+      "net_premium": 2.39,
+      "max_profit": 54.14,
+      "max_loss": -49.86,
+      "breakevens": [
+        1034.86
+      ],
+      "delta": 0.609,
+      "gamma": -0.00092,
+      "theta": 0.104,
+      "vega": -0.164
+    }
+  },
+  "backtest": {
+    "start": "2017-02-21",
+    "end": "2026-11-30",
+    "months": 118,
+    "stats": {
+      "Buy & Hold": {
+        "CAGR": 0.2353,
+        "Volatility": 0.2162,
+        "Sharpe (rf=0)": 1.0884,
+        "Max Drawdown": -0.2475,
+        "Worst Month": -0.2475,
+        "Best Month": 0.1401,
+        "% Months Called Away": null,
+        "Avg Premium Yield / Month": null
+      },
+      "Covered Call": {
+        "CAGR": 0.2019,
+        "Volatility": 0.176,
+        "Sharpe (rf=0)": 1.1471,
+        "Max Drawdown": -0.2332,
+        "Worst Month": -0.2332,
+        "Best Month": 0.116,
+        "% Months Called Away": 0.3475,
+        "Avg Premium Yield / Month": 0.0084
+      }
+    }
+  },
+  "valuation": {
+    "wacc": 0.0900715322170906,
+    "dcf_perpetuity": 381.76024115024273,
+    "dcf_exit": 655.0210549997496,
+    "tv_share_perpetuity": 0.620225086595482,
+    "dcf_perpetuity_range": [
+      314.1553688503629,
+      511.1318121820878
+    ],
+    "dcf_exit_range": [
+      471.4276471465143,
+      870.7424584654057
+    ],
+    "comps_ev_ebitda": {
+      "p25": 449.60278668014774,
+      "median": 495.70077073462744,
+      "p75": 511.4006398521151
+    },
+    "comps_pe_ntm": {
+      "p25": 428.52082889835026,
+      "median": 473.7931298879624,
+      "p75": 475.27522647080906
+    },
+    "peer_median_ev_ebitda": 13.698653971188127,
+    "peer_median_pe_ntm": 18.903106405842667,
+    "cost_ev_ebitda": 30.368214209108295,
+    "cost_pe_ntm": 41.38356147987376,
+    "week52": [
+      821.9263,
+      1105.04
+    ],
+    "reverse_dcf": {
+      "base_price": 381.76024115024273,
+      "base_wacc": 0.0900715322170906,
+      "implied_10y_revenue_cagr": 0.18969363673723882,
+      "implied_ebit_margin": 0.10118357298782048,
+      "base_ebit_margin": 0.038500000000000006,
+      "implied_wacc": 0.052109175484498234
+    },
+    "projection_fy2036": {
+      "Revenue": 546379.0586515925,
+      "EBIT": 21035.59375808631,
+      "EBITDA": 25843.729474220323,
+      "NOPAT": 15776.695318564733,
+      "D&A": 4808.135716134014,
+      "Capex": -8742.06493842548,
+      "Change in WC & other": 1054.8001394048365,
+      "UFCF": 12897.566235678103
+    },
+    "projection_fy2027": {
+      "Revenue": 327406.32,
+      "EBIT": 12605.143320000006,
+      "EBITDA": 15486.318936000007,
+      "NOPAT": 9453.857490000006,
+      "D&A": 2881.1756160000004,
+      "Capex": -7039.235879999999,
+      "Change in WC & other": 1181.744832000004,
+      "UFCF": 6477.542058000011
+    }
+  },
+  "real_estate": {
+    "metrics": {
+      "Going-in Cap Rate": 0.06729325714285714,
+      "Year 1 NOI": 235526.4,
+      "Annual Debt Service": 172554.57041357955,
+      "DSCR (Yr 1)": 1.364938636139798,
+      "Year 1 Cash-on-Cash": 0.04306704987368374,
+      "Avg Cash-on-Cash": 0.053968033133665834,
+      "Equity Invested": 1295000.0,
+      "Exit Value": 3900566.4190458776,
+      "Net Sale Proceeds": 1653899.6896789214,
+      "Levered IRR": 0.09846788746961521,
+      "Unlevered IRR": 0.07785145005486926,
+      "Equity Multiple": 1.5469827831810097
+    },
+    "mortgage_constant": 0.07584816281915585,
+    "max_price_12pct_irr": 3376353.74508371,
+    "leverage_scenarios": {
+      "0% LTV": {
+        "Year 1 Cash-on-Cash": 0.06395580887286241,
+        "Levered IRR": 0.07785268898135422,
+        "Equity Multiple": 1.3993822700760317,
+        "DSCR (Yr 1)": 8872.101134908688
+      },
+      "50% LTV": {
+        "Year 1 Cash-on-Cash": 0.052523140146416084,
+        "Levered IRR": 0.08950756827855222,
+        "Equity Multiple": 1.480165803949397,
+        "DSCR (Yr 1)": 1.7744202269817373
+      },
+      "65% LTV": {
+        "Year 1 Cash-on-Cash": 0.04306704987368374,
+        "Levered IRR": 0.09846788746961521,
+        "Equity Multiple": 1.5469827831810097,
+        "DSCR (Yr 1)": 1.364938636139798
+      },
+      "75% LTV": {
+        "Year 1 Cash-on-Cash": 0.03092589693091626,
+        "Levered IRR": 0.10918894477495944,
+        "Equity Multiple": 1.6327724849104877,
+        "DSCR (Yr 1)": 1.1829468179878246
+      }
+    }
+  },
+  "fixed_income": {
+    "ytm": 0.0498,
+    "price": 96.2550644445232,
+    "macaulay": 8.118907558630506,
+    "modified": 7.921658267763203,
+    "convexity": 75.33596533168405,
+    "dv01": 0.07624997270710371,
+    "shock_+200bp": {
+      "exact": -0.1443498233444368,
+      "duration": -0.15843316535526406,
+      "duration+convexity": -0.14336597228892725
+    },
+    "shock_-200bp": {
+      "exact": 0.1745983221593097,
+      "duration": 0.15843316535526406,
+      "duration+convexity": 0.17350035842160086
+    }
+  }
+}
